@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EcoSort AI - Clasificador de residuos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient-orb" aria-hidden="true"></div>
+  <main class="container">
+    <h1 aria-label="EcoSort AI"><span class="title-letter">E</span><span class="title-letter">c</span><span class="title-letter">o</span><span class="title-letter">S</span><span class="title-letter">o</span><span class="title-letter">r</span><span class="title-letter">t</span><span class="title-space"> </span><span class="title-letter">A</span><span class="title-letter">I</span></h1>
+    <p aria-label="Clasificación de residuos: papel, plástico y cartón."><span class="subtitle-word">Clasificación</span> <span class="subtitle-word">de</span> <span class="subtitle-word">residuos:</span> <span class="subtitle-word">papel,</span> <span class="subtitle-word">plástico</span> <span class="subtitle-word">y</span> <span class="subtitle-word">cartón.</span></p>
+
+    <section class="card">
+      <label for="imageUpload">Selecciona una imagen</label>
+      <input id="imageUpload" type="file" accept="image/*">
+      <img id="preview" alt="Vista previa de la imagen seleccionada" hidden>
+      <div class="action-row">
+        <button id="predictButton" type="button" disabled>Clasificar imagen</button>
+        <span id="loadingSpinner" class="loading-spinner" aria-label="Procesando" hidden></span>
+      </div>
+      <div class="save-row">
+        <label for="expectedClass">Clase esperada</label>
+        <select id="expectedClass" class="hidden-select" disabled>
+          <option value="" selected disabled>Seleccionar clase</option>
+          <option value="papel">Papel</option><option value="plastico">Plastico</option><option value="carton">Carton</option>
+        </select>
+        <div class="custom-select" id="classPicker">
+          <button id="classPickerButton" class="select-trigger" type="button" disabled>Seleccionar clase</button>
+          <div class="select-menu" id="classMenu" hidden>
+            <button type="button" data-value="papel">Papel</button>
+            <button type="button" data-value="plastico">Plastico</button>
+            <button type="button" data-value="carton">Carton</button>
+          </div>
+        </div>
+        <button id="saveResultButton" type="button" disabled>Guardar resultado CSV</button>
+      </div>
+      <p id="status">Carga primero el modelo y luego selecciona una imagen.</p>
+      <div id="result" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
