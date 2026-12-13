@@ -167,6 +167,37 @@ El script reutiliza `Tarea01/peso_papel.keras` y la imagen de prueba de `Tarea02
 
 El modelo Keras ocupa 17,009 bytes y el modelo TFLite optimizado 1,140 bytes, una reduccion del 93.30 %. La entrada invalida de 99 cm2 se rechaza correctamente. La imagen no mide el area automaticamente; esta se introduce de forma manual.
 
+## Evidencias de pruebas por tarea
+
+### Tarea 1
+
+- Datos usados para entrenar y probar la regresion: [`Tarea01/peso_papel.csv`](Tarea01/peso_papel.csv).
+- Notebook con graficos, metricas y predicciones: [`Tarea01/tarea01.ipynb`](Tarea01/tarea01.ipynb).
+- Modelo generado: [`Tarea01/peso_papel.keras`](Tarea01/peso_papel.keras).
+
+### Tarea 2
+
+- Resultados de las pruebas del clasificador: [`Tarea02/test_results.csv`](Tarea02/test_results.csv), [`Tarea02/test_results (1).csv`](Tarea02/test_results%20(1).csv) y [`Tarea02/test_results (2).csv`](Tarea02/test_results%20(2).csv).
+- Imagenes de entrenamiento: [`Tarea02/dataset/entrenamiento/`](Tarea02/dataset/entrenamiento/).
+- Imagenes de prueba por clase: [`Tarea02/dataset/prueba/`](Tarea02/dataset/prueba/), con carpetas `papel`, `plastico` y `carton`.
+- La aplicacion web y el modelo exportado se encuentran en [`Tarea02/web/`](Tarea02/web/).
+
+### Tarea 3
+
+- Tabla de comparacion Keras/TFLite: [`Tarea03/comparacion_inferencias.csv`](Tarea03/comparacion_inferencias.csv).
+- Imagen redimensionada: [`Tarea03/papel_redimensionado.jpg`](Tarea03/papel_redimensionado.jpg).
+- Imagen en escala de grises: [`Tarea03/papel_grises.jpg`](Tarea03/papel_grises.jpg).
+- Imagen con la prediccion superpuesta: [`Tarea03/papel_resultado.jpg`](Tarea03/papel_resultado.jpg).
+
+### Tarea 4
+
+- Tabla de pruebas con las areas 200, 500 y 900 cm2: [`Tarea04/comparacion_resultados.csv`](Tarea04/comparacion_resultados.csv).
+- Resumen de versiones, tamanos, tensores y resultados: [`Tarea04/resumen_ejecucion.txt`](Tarea04/resumen_ejecucion.txt).
+- Evidencia de validacion de entrada invalida: [`Tarea04/evidencia_entrada_invalida.txt`](Tarea04/evidencia_entrada_invalida.txt).
+- Imagenes de la prueba: [`Tarea04/imagenes/`](Tarea04/imagenes/), incluyendo original, redimensionada, escala de grises y resultado final.
+
+Los archivos CSV cumplen la funcion de hojas de calculo de resultados de las pruebas y pueden abrirse directamente con Excel o Google Sheets.
+
 ## Limitaciones
 
 - El área del papel se ingresa manualmente.
