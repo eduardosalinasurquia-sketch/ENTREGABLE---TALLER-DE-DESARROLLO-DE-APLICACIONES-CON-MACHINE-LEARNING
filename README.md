@@ -82,7 +82,7 @@ Peso estimado en gramos
 
 **Edge Computing** procesa los datos cerca de la fuente. **Fog Computing** agrega una capa local intermedia. Arduino Nano 33 BLE Sense es apropiado para sensores y modelos reducidos; Raspberry Pi ofrece más memoria y capacidad para OpenCV y TFLite.
 
-## <img src="https://cdn.simpleicons.org/openai/white" width="24" alt="OpenAI/Codex" /> Declaración de uso de IA
+## 🤖 Declaración de uso de IA (Codex)
 
 Se utilizó ChatGPT/Codex como apoyo para programación, documentación, organización del README y diagnóstico. El estudiante ejecutó y validó los resultados. Los datos de peso son simulados y las imágenes corresponden al dataset utilizado.
 
