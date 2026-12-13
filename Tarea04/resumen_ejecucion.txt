@@ -1,0 +1,11 @@
+TensorFlow: 2.22.0
+OpenCV: 4.12.0
+Keras: 17009 bytes
+TFLite optimizado: 1140 bytes
+Variación de tamaño: -93.30%
+Entrada TFLite: forma=[1, 1], tipo=<class 'numpy.float32'>
+Salida TFLite: forma=[1, 1], tipo=<class 'numpy.float32'>
+200 cm2: Keras=1.566184 g; TFLite=1.566184 g; diferencia=0.00000000 g
+500 cm2: Keras=3.980766 g; TFLite=3.980766 g; diferencia=0.00000000 g
+900 cm2: Keras=7.200207 g; TFLite=7.200207 g; diferencia=0.00000000 g
+Entrada inválida: El área debe estar entre 100 y 1000 cm²

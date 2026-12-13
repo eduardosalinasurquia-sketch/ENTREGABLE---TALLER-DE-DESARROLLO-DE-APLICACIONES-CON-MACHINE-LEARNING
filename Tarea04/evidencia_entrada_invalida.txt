@@ -1,0 +1,3 @@
+Entrada probada: 99 cm2
+Resultado: error controlado
+Mensaje: El área debe estar entre 100 y 1000 cm²
