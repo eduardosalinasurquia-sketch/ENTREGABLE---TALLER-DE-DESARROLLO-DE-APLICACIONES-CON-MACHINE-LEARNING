@@ -198,6 +198,26 @@ El modelo Keras ocupa 17,009 bytes y el modelo TFLite optimizado 1,140 bytes, un
 
 Los archivos CSV cumplen la funcion de hojas de calculo de resultados de las pruebas y pueden abrirse directamente con Excel o Google Sheets.
 
+### Vista previa de las pruebas
+
+#### Tarea 2 - Imagenes de prueba del clasificador
+
+| Papel | Plastico | Carton |
+|---|---|---|
+| ![Prueba papel](Tarea02/dataset/prueba/papel/images.jfif) | ![Prueba plastico](Tarea02/dataset/prueba/plastico/images.jfif) | ![Prueba carton](Tarea02/dataset/prueba/carton/images.jfif) |
+
+#### Tarea 3 - Procesamiento e inferencia
+
+| Imagen redimensionada | Escala de grises | Resultado |
+|---|---|---|
+| ![Redimensionada](Tarea03/papel_redimensionado.jpg) | ![Grises](Tarea03/papel_grises.jpg) | ![Resultado Tarea 3](Tarea03/papel_resultado.jpg) |
+
+#### Tarea 4 - Evidencias finales
+
+| Imagen original | Imagen redimensionada | Resultado con prediccion |
+|---|---|---|
+| ![Original Tarea 4](Tarea04/imagenes/imagen_original.jpg) | ![Redimensionada Tarea 4](Tarea04/imagenes/imagen_redimensionada.jpg) | ![Resultado Tarea 4](Tarea04/imagenes/resultado.jpg) |
+
 ## Limitaciones
 
 - El área del papel se ingresa manualmente.
