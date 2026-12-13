@@ -131,6 +131,42 @@ Peso estimado en gramos
 
 Se utilizó ChatGPT/Codex como asistente de programación y documentación durante el desarrollo. La asistencia incluyó orientación sobre la estructura del proyecto, generación y corrección de código, diseño de la interfaz, integración del modelo, organización del README y diagnóstico de errores. El estudiante revisó, ejecutó y validó los resultados, las predicciones y los archivos entregables. Los datos de peso son simulados y las imágenes corresponden al dataset utilizado en el proyecto.
 
+## Tarea 4 - Vision artificial e IA en dispositivos de bajo consumo
+
+### Objetivo
+
+Consolidar EcoSort AI como una aplicacion ejecutable localmente: procesar una imagen de papel con OpenCV, convertir y optimizar el modelo con TensorFlow Lite, recibir un area manual entre 100 y 1000 cm2 y mostrar el peso estimado sobre la imagen.
+
+### Ejecucion
+
+Desde la raiz del proyecto:
+
+```bash
+pip install opencv-python numpy tensorflow
+python Tarea04/tarea04.py
+```
+
+El script reutiliza `Tarea01/peso_papel.keras` y la imagen de prueba de `Tarea02`. Genera las imagenes procesadas, `resultado.jpg`, el modelo optimizado `peso_papel.tflite`, la tabla de comparacion y la evidencia de una entrada invalida.
+
+### Archivos principales
+
+- `Tarea04/tarea04.py`: codigo ejecutable de la tarea.
+- `Tarea04/peso_papel.tflite`: modelo convertido con `tf.lite.Optimize.DEFAULT`.
+- `Tarea04/imagenes/`: imagen original, redimensionada, escala de grises y resultado.
+- `Tarea04/comparacion_resultados.csv`: resultados Keras frente a TFLite.
+- `Tarea04/resumen_ejecucion.txt`: versiones, tamanos, tensores y resultados.
+- `Tarea04/evidencia_entrada_invalida.txt`: validacion del rango permitido.
+
+### Resultados verificados
+
+| Area | Keras | TFLite | Diferencia |
+|---:|---:|---:|---:|
+| 200 cm2 | 1.566184 g | 1.566184 g | 0.00000000 g |
+| 500 cm2 | 3.980766 g | 3.980766 g | 0.00000000 g |
+| 900 cm2 | 7.200207 g | 7.200207 g | 0.00000000 g |
+
+El modelo Keras ocupa 17,009 bytes y el modelo TFLite optimizado 1,140 bytes, una reduccion del 93.30 %. La entrada invalida de 99 cm2 se rechaza correctamente. La imagen no mide el area automaticamente; esta se introduce de forma manual.
+
 ## Limitaciones
 
 - El área del papel se ingresa manualmente.
